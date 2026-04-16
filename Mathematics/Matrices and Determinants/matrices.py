@@ -121,40 +121,45 @@ class Matrix():
         
 if __name__ == '__main__':
     
+    # A = Matrix(
+    #     [[1, 2, 3],
+    #      [2, 3, 4],
+    #      [3, 4, 5]]
+    # )
+    
+    # B = Matrix(
+    #     [[1, 2],
+    #      [4, 1],
+    #      [3, 2]]
+    # )
+    
+    # C = Matrix(
+    #     [[2, 3],
+    #      [7, 6]]
+    # )
+    
+    # print(f"A = {A}")
+    # print(f"B = {B}")
+    # print(f"C = {C}")
+    
+    # print(f"AB = {A*B}")
+    # print(f"BC = {B*C}")
+    
+    # print(f"I2 = {Matrix.identity(2)}")
+    # print(f"Z_3_4 = {Matrix.zero(3, 4)}")
+    
+    # Z_1_2 = Matrix.zero(1, 2)
+    # Z_2_1 = Matrix.zero(2, 1)
+    
+    # print(f"Z_1_2 = {Z_1_2}")
+    # print(f"Z_2_1 = {Z_2_1}")
+    
+    # print(f"Is Z_1_2 = Z_2_1?\n-> {Z_1_2 == Z_2_1}")
+    
+    # print(Matrix.display.__doc__)
     A = Matrix(
         [[1, 2, 3],
-         [2, 3, 4],
-         [3, 4, 5]]
+         [4, 5],
+         [1, 2, 3]]
     )
-    
-    B = Matrix(
-        [[1, 2],
-         [4, 1],
-         [3, 2]]
-    )
-    
-    C = Matrix(
-        [[2, 3],
-         [7, 6]]
-    )
-    
-    print(f"A = {A}")
-    print(f"B = {B}")
-    print(f"C = {C}")
-    
-    print(f"AB = {A*B}")
-    print(f"BC = {B*C}")
-    
-    print(f"I2 = {Matrix.identity(2)}")
-    print(f"Z_3_4 = {Matrix.zero(3, 4)}")
-    
-    Z_1_2 = Matrix.zero(1, 2)
-    Z_2_1 = Matrix.zero(2, 1)
-    
-    print(f"Z_1_2 = {Z_1_2}")
-    print(f"Z_2_1 = {Z_2_1}")
-    
-    print(f"Is Z_1_2 = Z_2_1?\n-> {Z_1_2 == Z_2_1}")
-    
-    print(Matrix.display.__doc__)
-    
+    print(A + A.identity)
